@@ -1,0 +1,6 @@
+datos/*.db
+datos/*.db-shm
+datos/*.db-wal
+__pycache__/
+.venv/
+.DS_Store
