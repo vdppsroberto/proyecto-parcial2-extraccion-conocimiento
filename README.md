@@ -3,7 +3,7 @@
 Universidad Tecnológica de Querétaro · Ingeniería en Desarrollo y Gestión de Software · IDGS 17
 
 Alumno: Roberto Emmanuel Martínez Reséndiz (2022371164)
-Docente: M.C.C. Emmanuel Martínez Hernández
+Docente: Emmanuel Martínez Hernández
 
 Proyecto con tres bases de datos SQLite. En cada una se hacen tres fases, ETL con ruido, caracterización de variables y entrenamiento de tres modelos (Regresión Logística, XGBoost y Red Neuronal con backpropagation), y se contestan sus preguntas analíticas. El reporte completo está en [`reporte/Proyecto_Parcial_2.pdf`](reporte/Proyecto_Parcial_2.pdf).
 
